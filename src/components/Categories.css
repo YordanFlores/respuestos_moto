@@ -1,0 +1,72 @@
+.categories {
+  padding: var(--section-padding);
+  background: var(--fondo);
+}
+
+.section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--honda-negro);
+  margin: 0 0 1.5rem;
+  text-align: center;
+}
+
+.categories__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.categories__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--honda-negro);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.categories__card:hover {
+  border-color: var(--honda-rojo);
+  box-shadow: var(--sombra);
+  color: var(--honda-negro);
+  text-decoration: none;
+}
+
+.categories__icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.categories__name {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .categories__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .categories__grid {
+    grid-template-columns: repeat(6, 1fr);
+    gap: 1.5rem;
+  }
+
+  .categories__card {
+    padding: 2rem 1rem;
+  }
+
+  .categories__icon {
+    font-size: 2.5rem;
+  }
+}

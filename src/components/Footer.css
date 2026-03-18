@@ -1,0 +1,125 @@
+.footer {
+  margin-top: auto;
+  background: var(--honda-negro);
+  color: var(--gris-300);
+  padding: 2rem 0 1rem;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 640px) {
+  .footer__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .footer__grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+.footer__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--honda-blanco);
+  margin: 0 0 0.75rem;
+}
+
+.footer__slogan,
+.footer__address p {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+}
+
+.footer__address a {
+  color: var(--gris-300);
+}
+
+.footer__address a:hover {
+  color: var(--honda-blanco);
+  text-decoration: none;
+}
+
+.footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer__links a {
+  color: var(--gris-300);
+  font-size: 0.875rem;
+}
+
+.footer__links a:hover {
+  color: var(--honda-blanco);
+  text-decoration: none;
+}
+
+.footer__social {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer__social a {
+  color: var(--gris-300);
+  font-size: 0.875rem;
+}
+
+.footer__social a:hover {
+  color: var(--honda-blanco);
+  text-decoration: none;
+}
+
+.footer__block--newsletter p {
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+}
+
+.footer__newsletter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.footer__newsletter-input {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--gris-500);
+  border-radius: 6px;
+  background: var(--gris-700);
+  color: var(--honda-blanco);
+  font-size: 0.9375rem;
+}
+
+.footer__newsletter-input::placeholder {
+  color: var(--gris-500);
+}
+
+.footer__newsletter-btn {
+  white-space: nowrap;
+}
+
+.footer__bottom {
+  padding-top: 1rem;
+  border-top: 1px solid var(--gris-700);
+  text-align: center;
+}
+
+.footer__bottom p {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--gris-500);
+}

@@ -1,0 +1,73 @@
+.trust-section {
+  padding: var(--section-padding);
+  background: var(--fondo-sec);
+}
+
+.trust-section__benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.trust-section__item {
+  text-align: center;
+  padding: 1rem;
+}
+
+.trust-section__icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.trust-section__item-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--honda-negro);
+  margin: 0 0 0.25rem;
+}
+
+.trust-section__item-text {
+  font-size: 0.8125rem;
+  color: var(--texto-claro);
+  margin: 0;
+}
+
+.trust-section__testimonials-title {
+  margin-bottom: 1rem;
+}
+
+.trust-section__testimonials {
+  display: grid;
+  gap: 1rem;
+}
+
+.trust-section__quote {
+  margin: 0;
+  padding: 1.25rem;
+  background: var(--fondo);
+  border-radius: 8px;
+  border-left: 4px solid var(--honda-rojo);
+}
+
+.trust-section__quote p {
+  margin: 0 0 0.75rem;
+  font-style: italic;
+  color: var(--texto);
+}
+
+.trust-section__quote footer {
+  font-size: 0.8125rem;
+  color: var(--texto-claro);
+}
+
+@media (min-width: 640px) {
+  .trust-section__benefits {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .trust-section__testimonials {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

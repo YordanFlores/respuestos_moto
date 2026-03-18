@@ -1,0 +1,62 @@
+.models-section {
+  padding: var(--section-padding);
+  background: var(--fondo-sec);
+}
+
+.models-section__intro {
+  text-align: center;
+  color: var(--texto-claro);
+  margin: 0 0 1.5rem;
+  font-size: 0.9375rem;
+}
+
+.models-section__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.models-section__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.25rem 1rem;
+  background: var(--fondo);
+  border: 2px solid var(--borde);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--honda-negro);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.models-section__card:hover,
+.models-section__card--active {
+  border-color: var(--honda-rojo);
+  background: rgba(230, 0, 18, 0.04);
+  color: var(--honda-negro);
+  text-decoration: none;
+}
+
+.models-section__name {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.models-section__link {
+  font-size: 0.8125rem;
+  color: var(--honda-rojo);
+  margin-top: 0.25rem;
+}
+
+@media (min-width: 640px) {
+  .models-section__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .models-section__grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

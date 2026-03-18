@@ -1,0 +1,65 @@
+.promotions {
+  padding: var(--section-padding);
+  background: var(--fondo);
+}
+
+.promotions__carousel {
+  overflow: hidden;
+  position: relative;
+}
+
+.promotions__track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.promotions__slide {
+  flex: 0 0 100%;
+  padding: 0 0.25rem;
+}
+
+.promotions__card {
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+}
+
+.promotions__card:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.promotions__dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.promotions__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: var(--gris-300);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s;
+}
+
+.promotions__dot--active {
+  background: var(--honda-rojo);
+  transform: scale(1.2);
+}
+
+@media (min-width: 640px) {
+  .promotions__slide {
+    flex: 0 0 50%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .promotions__slide {
+    flex: 0 0 33.333%;
+  }
+}
